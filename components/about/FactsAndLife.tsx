@@ -42,7 +42,7 @@ export default function FactsAndLife() {
           </div>
           <p className="mt-6 text-muted">
             I was born and raised in Phoenix, went to school in Tucson and
-            settled in {person.location.city}. Family comes first for me, and
+            have stayed in Arizona ever since. Family comes first for me, and
             being an uncle is one of my favorite jobs. Most of what I know
             about patience I learned there, not at a desk.
           </p>

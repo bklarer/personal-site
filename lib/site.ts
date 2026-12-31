@@ -16,14 +16,13 @@ export const person = {
   role: "Founder of Practical A.T.",
   tagline: "Automation and AI implementation for small and medium businesses",
   location: {
-    city: "Prescott",
     region: "Arizona",
     regionCode: "AZ",
     country: "US",
   },
   /** One sentence. Used for meta descriptions and the Person schema. */
   summary:
-    "Benjamin Klarer is the founder of Practical A.T. in Prescott, Arizona. He builds automation, AI workflows and marketing systems that help small and medium businesses answer leads faster and book more jobs.",
+    "Benjamin Klarer is the founder of Practical A.T. in Arizona. He builds automation, AI workflows and marketing systems that help small and medium businesses answer leads faster and book more jobs.",
   /**
    * Third-person bio for LinkedIn and other profiles. Not shown on this site.
    * Reuse the exact text elsewhere so search engines and AI assistants see one
@@ -31,7 +30,7 @@ export const person = {
    */
   bio: [
     "Benjamin Klarer is the founder of Practical A.T., where he sets up automation, AI workflows and marketing systems for small and medium businesses. His work covers lead follow-up, appointment reminders, review management, paid ads and reporting.",
-    "Before that he spent five years in sales at Verizon, advised more than 200 small-business clients as an Enrolled Agent, and trained as a software developer before AI coding tools existed. He spent two years building web applications and managing projects with Eightfold Technologies. He holds a degree in Business Management from the University of Arizona and lives in Prescott, Arizona.",
+    "Before that he spent five years in sales at Verizon, advised more than 200 small-business clients as an Enrolled Agent, and trained as a software developer before AI coding tools existed. He spent two years building web applications and managing projects with Eightfold Technologies. He holds a degree in Business Management from the University of Arizona and lives in Arizona.",
   ],
   image: "/images/benjamin-klarer.jpg",
   /**
@@ -341,7 +340,7 @@ export const quickFacts = [
     detail: "Automation, AI implementation, and project and task management",
   },
   { term: "Works with", detail: "Small and medium businesses" },
-  { term: "Based in", detail: "Prescott, Arizona" },
+  { term: "Based in", detail: "Arizona" },
   { term: "Education", detail: "Business Management, University of Arizona (2015)" },
   { term: "Training", detail: "Full-stack software engineering, Flatiron School (2023)" },
   { term: "License", detail: "Enrolled Agent (IRS)" },

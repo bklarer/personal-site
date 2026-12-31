@@ -81,7 +81,7 @@ export default function AboutPage() {
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted">
               I&apos;m {person.name}, founder of {company.name} in{" "}
-              {person.location.city}, {person.location.region}. I came to
+              {person.location.region}. I came to
               automation and AI after years of advising small businesses and
               building software, and I still lean on both every day.
             </p>

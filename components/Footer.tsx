@@ -10,7 +10,7 @@ export default function Footer() {
         <div>
           <p className="font-display text-2xl font-medium">{person.name}</p>
           <p className="mt-3 max-w-sm text-muted">
-            {person.tagline}. Based in {person.location.city},{" "}
+            {person.tagline}. Based in{" "}
             {person.location.region}.
           </p>
           <ProfileLinks

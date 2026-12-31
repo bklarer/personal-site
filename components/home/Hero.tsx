@@ -22,7 +22,7 @@ export default function Hero() {
 
         <div className="shell relative flex flex-col items-center pt-10 text-center md:pt-14">
           <p className="eyebrow rise" style={step(0)}>
-            {person.role} · {person.location.city}, {person.location.region}
+            {person.role} · {person.location.region}
           </p>
 
           <h1

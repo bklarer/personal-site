@@ -31,7 +31,6 @@ const personNode = {
   description: person.summary,
   address: {
     "@type": "PostalAddress",
-    addressLocality: person.location.city,
     addressRegion: person.location.regionCode,
     addressCountry: person.location.country,
   },
