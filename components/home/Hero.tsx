@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 
-import { capabilities, company, person, stats } from "@/lib/site";
+import { company, person, stats } from "@/lib/site";
 
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
@@ -20,31 +20,14 @@ export default function Hero() {
           className="pointer-events-none absolute inset-x-0 -top-40 mx-auto h-[32rem] max-w-4xl rounded-full bg-accent-soft opacity-70 blur-3xl"
         />
 
-        <div className="shell relative flex flex-col items-center pb-28 pt-10 text-center md:pb-32 md:pt-16 lg:min-h-[64svh] lg:justify-center">
-          <div
-            className="rise flex items-center gap-3 rounded-full border border-line bg-paper py-1.5 pl-1.5 pr-5"
-            style={step(0)}
-          >
-            <Image
-              src={person.image}
-              alt={`Portrait of ${person.name}`}
-              width={96}
-              height={96}
-              priority
-              sizes="44px"
-              className="h-11 w-11 rounded-full object-cover object-[50%_35%]"
-            />
-            <p className="text-left text-sm font-semibold leading-tight">
-              {person.role}
-              <span className="block font-normal text-muted">
-                {person.location.city}, {person.location.region}
-              </span>
-            </p>
-          </div>
+        <div className="shell relative flex flex-col items-center pt-10 text-center md:pt-14">
+          <p className="eyebrow rise" style={step(0)}>
+            {person.role} · {person.location.city}, {person.location.region}
+          </p>
 
           <h1
             id="hero-title"
-            className="rise mt-7 text-[clamp(3rem,10vw,7.5rem)] leading-[0.95]"
+            className="rise mt-4 text-[clamp(3rem,10vw,7rem)] leading-[0.95]"
             style={step(1)}
           >
             {person.name}
@@ -73,26 +56,24 @@ export default function Hero() {
             </Link>
           </div>
 
-          <ul
-            aria-label="What I do"
-            className="rise mt-9 hidden flex-wrap justify-center gap-x-2 gap-y-2 sm:flex"
+          <div
+            className="rise relative mt-10 aspect-[4/3] w-full overflow-hidden rounded-t-[1.75rem] bg-accent-soft sm:aspect-[3/2] lg:aspect-[2/1]"
             style={step(4)}
           >
-            {capabilities.map((capability) => (
-              <li key={capability.id}>
-                <a
-                  href={`#${capability.id}`}
-                  className="inline-flex min-h-9 items-center rounded-full border border-line bg-paper px-4 text-sm font-medium text-muted transition-colors hover:border-accent hover:text-accent"
-                >
-                  {capability.title}
-                </a>
-              </li>
-            ))}
-          </ul>
+            <Image
+              src={person.heroImage.src}
+              alt={person.heroImage.alt}
+              fill
+              priority
+              sizes="(min-width: 1152px) 67rem, 100vw"
+              className="object-cover"
+              style={{ objectPosition: person.heroImage.focus }}
+            />
+          </div>
         </div>
       </section>
 
-      <section aria-labelledby="proof-title" className="relative -mt-16">
+      <section aria-labelledby="proof-title" className="relative -mt-12 md:-mt-20">
         <div className="shell">
           <div className="rounded-[1.75rem] border border-line bg-paper px-6 py-7 shadow-[0_24px_60px_-36px_rgba(13,27,62,0.35)] md:px-10 md:py-9">
             <h2

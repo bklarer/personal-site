@@ -33,6 +33,16 @@ export const person = {
     "He started his career in tax strategy and accounting, serving more than 200 clients, then trained as a full-stack developer at Flatiron School before AI coding tools existed. He spent two years building web applications and managing projects with Eightfold Technologies. He holds a degree in Business Management from the University of Arizona and lives in Prescott, Arizona.",
   ],
   image: "/images/benjamin-klarer.jpg",
+  /**
+   * Wide photo shown across the Home hero. TODO(ben): swap for a landscape
+   * photo where you are smiling and roughly centered, at least 2000px wide.
+   * `focus` is the CSS object-position that keeps your face in the crop.
+   */
+  heroImage: {
+    src: "/images/benjamin-klarer-colorado.jpg",
+    alt: "Benjamin Klarer smiling and giving a thumbs up on a zipline platform above a pine forest",
+    focus: "50% 42%",
+  },
 } as const;
 
 export const company = {
