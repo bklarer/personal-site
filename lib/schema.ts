@@ -2,6 +2,7 @@ import {
   SITE_URL,
   company,
   companyProfiles,
+  credentials,
   education,
   knowsAbout,
   live,
@@ -38,6 +39,12 @@ const personNode = {
   alumniOf: education.map((entry) => ({
     "@type": "EducationalOrganization",
     name: entry.school,
+  })),
+  hasCredential: credentials.map((credential) => ({
+    "@type": "EducationalOccupationalCredential",
+    name: credential.name,
+    credentialCategory: "license",
+    recognizedBy: { "@type": "GovernmentOrganization", name: credential.issuer },
   })),
   knowsAbout: [...knowsAbout],
   sameAs: [...live(personalProfiles).map((profile) => profile.url), company.url],

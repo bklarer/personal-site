@@ -33,7 +33,7 @@ There is deliberately no email address on the site.
 
 ### Checklist outside this repo
 
-1. Use the "Short bio" from the About page, the same headshot and the name "Benjamin Klarer" on every profile.
+1. Use the bio text in `person.bio` in `lib/site.ts` (it is not shown on the site), the same headshot and the name "Benjamin Klarer" on every profile.
 2. Link each profile back to https://www.benjaminklarer.com.
 3. Verify the domain in Google Search Console and Bing Webmaster Tools and submit `/sitemap.xml`.
 4. Turn on Web Analytics and Speed Insights for the project in the Vercel dashboard. The components are already in the layout.

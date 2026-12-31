@@ -6,7 +6,7 @@ const pages = [
     href: "/about",
     eyebrow: "About",
     title: "Who I am and how I got here",
-    body: "Tax strategy, then software, then automation. The full story, quick facts and life outside work.",
+    body: "Sales, small-business advising, software, then automation. The full story, quick facts and life outside work.",
     cta: "Read about me",
   },
   {

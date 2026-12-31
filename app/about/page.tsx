@@ -6,10 +6,10 @@ import CompanyCta from "@/components/CompanyCta";
 import { pageMetadata } from "@/lib/metadata";
 import JsonLd from "@/components/JsonLd";
 import { profilePage } from "@/lib/schema";
-import { company, education, person, toolbox } from "@/lib/site";
+import { company, credentials, education, person, toolbox } from "@/lib/site";
 
 const description =
-  "The story of Benjamin Klarer: business degree, tax strategist, software developer, and now founder of Practical A.T., building automation and AI systems for local service businesses.";
+  "The story of Benjamin Klarer: business degree, sales, small-business advising, software development, and now founder of Practical A.T., building automation and AI systems for local service businesses.";
 
 export const metadata = pageMetadata({ title: "About", description, path: "/about" });
 
@@ -24,12 +24,20 @@ const chapters = [
     ],
   },
   {
+    id: "verizon",
+    years: "2015 to 2020",
+    title: "Five years in sales",
+    body: [
+      "After graduating I went into sales at Verizon and stayed for five years. I also took part in one of the company's development programs. Talking with customers all day is where I learned to find out what someone needs before suggesting anything.",
+    ],
+  },
+  {
     id: "tax",
     years: "2020 to 2023",
-    title: "Tax strategy, and my own company",
+    title: "My own company, and 200 small businesses",
     body: [
-      "In January 2020 I founded Practical Accounting & Tax LLC. Working with E.R. Taxes, I handled tax strategy, tax preparation, accounting and reporting for small businesses, and tested the software the practice relied on.",
-      "Over four years I worked with more than 200 clients. Sitting across from that many owners taught me how small businesses really run, where the money leaks, and how much time gets lost to work that a system could do.",
+      "In January 2020 I founded Practical Accounting & Tax LLC. I became an Enrolled Agent, licensed by the IRS, and worked with E.R. Taxes on tax strategy, tax preparation, accounting and reporting for small businesses. I also tested the software the practice relied on.",
+      "Over four years I worked with more than 200 clients. Sitting across from that many owners taught me how small businesses really run. It is also where I started thinking in bottlenecks: most businesses have one constraint holding back everything else, and finding it comes before fixing anything.",
     ],
   },
   {
@@ -37,8 +45,8 @@ const chapters = [
     years: "2022 to 2025",
     title: "Learning to build software by hand",
     body: [
-      "I wanted to build the tools I kept wishing my clients had, so in 2022 I enrolled at Flatiron School and learned JavaScript, React, Ruby and Rails. This was before AI coding assistants, which means I learned to read, write and debug code the slow way. That still matters every time I check what an AI has produced.",
-      "In March 2023 I launched the software and automation side of my company under the name Practical A.T. and began contracting with Eightfold Technologies. Over two years I built web applications there, mostly on the frontend: a dispatch app for scheduling police officers, an e-commerce shop for health products, a Shopify store for commercial kitchen equipment and an app for a business brokerage.",
+      "I wanted to build the tools I kept wishing my clients had, so in 2022 I enrolled at Flatiron School and learned full-stack web development. This was before AI coding assistants, which means I learned to read, write and debug code the slow way. That still matters every time I check what an AI has produced.",
+      "In March 2023 I launched the software and automation side of my company under the name Practical A.T. and began contracting with Eightfold Technologies. Over two years I built web applications there, mostly on the frontend: a dispatch app for scheduling police officers, an e-commerce shop for health products, an online store for commercial kitchen equipment and an app for a business brokerage.",
       "Just as much of the job was keeping projects moving. I coordinated between multiple teams to keep tasks and dependencies updated and the client informed. I also scoped work, set priorities and ran QA.",
     ],
   },
@@ -73,8 +81,8 @@ export default function AboutPage() {
             <p className="mt-6 max-w-xl text-lg text-muted">
               I&apos;m {person.name}, founder of {company.name} in{" "}
               {person.location.city}, {person.location.region}. I came to
-              automation and AI through tax strategy and software development,
-              and I still use both every day.
+              automation and AI after years of advising small businesses and
+              building software, and I still lean on both every day.
             </p>
           </div>
           <div className="relative mx-auto w-full max-w-sm lg:mx-0 lg:justify-self-end">
@@ -182,37 +190,26 @@ export default function AboutPage() {
             ))}
           </dl>
 
-          <div className="mt-16 grid gap-8 md:grid-cols-12">
-            <div className="md:col-span-4">
-              <p className="eyebrow">Education</p>
-              <ul className="mt-4 space-y-5">
-                {education.map((entry) => (
-                  <li key={entry.id}>
-                    <p className="font-display text-xl">{entry.school}</p>
-                    <p className="text-muted">
-                      {entry.credential}, {entry.start} to {entry.end}
-                    </p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div
-              aria-labelledby="bio-title"
-              role="region"
-              className="rounded-[1.5rem] border border-line bg-surface p-6 md:col-span-8 md:p-8"
-            >
-              <h2
-                id="bio-title"
-                className="font-sans text-[0.8125rem] font-semibold uppercase tracking-[0.14em] text-accent"
-              >
-                Short bio
-              </h2>
-              <div className="mt-4 space-y-4">
-                {person.bio.map((paragraph) => (
-                  <p key={paragraph.slice(0, 32)}>{paragraph}</p>
-                ))}
-              </div>
-            </div>
+          <div className="mt-16">
+            <p className="eyebrow">Education and license</p>
+            <ul className="mt-4 grid gap-6 sm:grid-cols-3">
+              {education.map((entry) => (
+                <li key={entry.id}>
+                  <p className="font-display text-xl">{entry.school}</p>
+                  <p className="text-muted">
+                    {entry.credential}, {entry.start} to {entry.end}
+                  </p>
+                </li>
+              ))}
+              {credentials.map((credential) => (
+                <li key={credential.name}>
+                  <p className="font-display text-xl">{credential.name}</p>
+                  <p className="text-muted">
+                    Licensed by the {credential.issuer}
+                  </p>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

@@ -53,8 +53,8 @@ export default function Footer() {
 
       <div className="shell">
         <p className="border-t border-line py-6 text-sm text-muted">
-          © {new Date().getFullYear()} {person.name}. {company.name} is a trade
-          name of {company.legalName}.
+          © {new Date().getFullYear()} {person.name}. {company.name} is{" "}
+          {company.relationship} {company.legalName}.
         </p>
       </div>
     </footer>

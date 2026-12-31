@@ -25,12 +25,13 @@ export const person = {
   summary:
     "Benjamin Klarer is the founder of Practical A.T. in Prescott, Arizona. He builds automation, AI workflows and marketing systems that help local service businesses answer leads faster and book more jobs.",
   /**
-   * The official third-person bio. Reuse this exact text on LinkedIn and every
-   * other profile so search engines and AI assistants see one consistent story.
+   * Third-person bio for LinkedIn and other profiles. Not shown on this site.
+   * Reuse the exact text elsewhere so search engines and AI assistants see one
+   * consistent story.
    */
   bio: [
     "Benjamin Klarer is the founder of Practical A.T., where he sets up automation, AI workflows and marketing systems for local service businesses. His work covers lead follow-up, appointment reminders, review management, paid ads and reporting.",
-    "He started his career in tax strategy and accounting, serving more than 200 clients, then trained as a full-stack developer at Flatiron School before AI coding tools existed. He spent two years building web applications and managing projects with Eightfold Technologies. He holds a degree in Business Management from the University of Arizona and lives in Prescott, Arizona.",
+    "Before that he spent five years in sales at Verizon, advised more than 200 small-business clients as an Enrolled Agent, and trained as a software developer before AI coding tools existed. He spent two years building web applications and managing projects with Eightfold Technologies. He holds a degree in Business Management from the University of Arizona and lives in Prescott, Arizona.",
   ],
   image: "/images/benjamin-klarer.jpg",
   /**
@@ -52,7 +53,19 @@ export const company = {
   description:
     "Practical A.T. sets up automation, AI workflows and marketing systems for local service businesses.",
   foundingDate: "2020",
+  /** How the trade name relates to the legal entity. Shown in the footer. */
+  relationship: "the automation division of",
 } as const;
+
+/** Professional licenses. Used in quick facts, the Work page and structured data. */
+export const credentials = [
+  {
+    name: "Enrolled Agent",
+    issuer: "Internal Revenue Service",
+    issuerShort: "IRS",
+    note: "Federal license to represent taxpayers before the IRS.",
+  },
+] as const;
 
 export type Profile = { label: string; url: string };
 
@@ -138,9 +151,9 @@ export const capabilities = [
     summary:
       "The foundation under everything else. I learned to program before AI could write the code for me.",
     done: [
-      "JavaScript, TypeScript, React and Next.js",
-      "Ruby and Rails",
+      "JavaScript, TypeScript and Next.js",
       "Web apps for dispatch, e-commerce and business brokering",
+      "n8n, GoHighLevel and Airtable",
     ],
   },
 ] as const;
@@ -162,20 +175,20 @@ export const caseStudy = {
 
 export const principles = [
   {
-    title: "Fix the process first",
+    title: "Find the bottleneck",
+    body: "Every business has one constraint holding everything else back. I look for that first, because fixing anything else will not change the result.",
+  },
+  {
+    title: "Fix the process, then automate",
     body: "Automating a messy process gives you a faster mess. I map how the work really happens before I build anything.",
   },
   {
     title: "Follow the numbers",
-    body: "Years in tax strategy left me with a habit: if it matters, it gets measured. Leads, response times, show rates, revenue.",
+    body: "If it matters, it gets measured: leads, response times, show rates, revenue. The numbers decide what gets built next.",
   },
   {
-    title: "Plain language",
-    body: "You should understand what was built and why. No jargon, no black boxes, and a straight answer when something will not work.",
-  },
-  {
-    title: "Built for the people using it",
-    body: "A system only helps if the team uses it on a busy Tuesday. I keep things simple enough to survive real life.",
+    title: "Plain language, built for real use",
+    body: "You should understand what was built and why, and your team should still be using it on a busy Tuesday. No jargon and no black boxes.",
   },
 ] as const;
 
@@ -219,7 +232,7 @@ export const roles: Role[] = [
     points: [
       "A dispatch app for scheduling police officers on private jobs, including a report builder and a messaging tool for email, SMS and push notifications",
       "An e-commerce shop for a health products company",
-      "A Shopify store for commercial kitchen equipment",
+      "An online store for commercial kitchen equipment",
       "A web app for a business brokerage",
       "Coordinated between multiple teams to keep tasks and dependencies updated, and kept the client informed",
       "Ran QA on each app and turned the findings into tracked tasks",
@@ -237,11 +250,24 @@ export const roles: Role[] = [
     summary:
       "I founded my company to provide tax strategy, tax preparation, accounting and reporting for small businesses, working with E.R. Taxes.",
     points: [
+      "Licensed as an Enrolled Agent by the IRS",
       "Built tailored tax strategies for more than 200 clients",
       "Prepared returns, kept books and produced financial reports",
       "Tested and evaluated software tools for the practice",
       "Grew the business through referrals",
     ],
+  },
+  {
+    // TODO(ben): confirm the job title, the exact years and the name of the
+    // development program, then add two or three results from this role.
+    id: "verizon",
+    title: "Sales",
+    organisation: "Verizon",
+    start: "2015",
+    end: "2020",
+    summary:
+      "Five years in sales, working directly with customers every day.",
+    points: ["Took part in a company development program"],
   },
 ];
 
@@ -252,7 +278,7 @@ export const education = [
     credential: "Full-stack software engineering",
     start: "May 2022",
     end: "May 2023",
-    note: "JavaScript, React, Ruby and Rails, learned and practiced before AI coding assistants.",
+    note: "Full-stack web development, learned and practiced before AI coding assistants.",
   },
   {
     id: "arizona",
@@ -266,20 +292,20 @@ export const education = [
 
 export const toolbox = [
   {
-    group: "Automation and marketing",
-    items: ["GoHighLevel", "Meta Ads", "Google Business Profile", "Yelp", "SMS and email sequences"],
-  },
-  {
     group: "AI",
     items: ["AI-drafted customer replies", "Automated reporting", "Workflow design", "AI-assisted development"],
   },
   {
+    group: "Marketing",
+    items: ["Meta Ads", "Google Business Profile", "Yelp", "SMS and email sequences", "Website management"],
+  },
+  {
     group: "Software",
-    items: ["JavaScript", "TypeScript", "React", "Next.js", "Ruby", "Rails", "Shopify"],
+    items: ["n8n", "GoHighLevel", "Airtable", "JavaScript", "TypeScript", "Next.js"],
   },
   {
     group: "Business",
-    items: ["Tax strategy", "Accounting", "Financial reporting", "Project management", "Client communication"],
+    items: ["Small and medium business operations", "Process design", "Bottleneck analysis", "Project management", "Client communication"],
   },
 ] as const;
 
@@ -294,7 +320,11 @@ export const knowsAbout = [
   "Meta advertising",
   "Reputation management",
   "Full-stack web development",
-  "Tax strategy",
+  "Small business operations",
+  "Process improvement",
+  "Bottleneck analysis",
+  "n8n",
+  "Airtable",
 ] as const;
 
 export const quickFacts = [
@@ -308,7 +338,8 @@ export const quickFacts = [
   { term: "Based in", detail: "Prescott, Arizona" },
   { term: "Education", detail: "Business Management, University of Arizona (2015)" },
   { term: "Training", detail: "Full-stack software engineering, Flatiron School (2023)" },
-  { term: "Background", detail: "Tax strategy, accounting and software development" },
+  { term: "License", detail: "Enrolled Agent (IRS)" },
+  { term: "Background", detail: "Small-business advising, sales and software development" },
 ] as const;
 
 export const nav = [
