@@ -77,7 +77,7 @@ export const live = (profiles: Profile[]) =>
   profiles.filter((profile) => profile.url.trim() !== "");
 
 export const stats = {
-  context: "In six months, for one local service business in Arizona",
+  context: "Most recent project for a local small business. In six months:",
   items: [
     { value: "300+", label: "leads generated" },
     { value: "$500K+", label: "in jobs from those leads" },
