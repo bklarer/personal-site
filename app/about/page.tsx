@@ -163,14 +163,16 @@ export default function AboutPage() {
               See my work history
             </Link>
           </div>
-          <div className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem] bg-accent-soft">
-            <Image
-              src="/images/benjamin-klarer-colorado.jpg"
-              alt={`${person.name} smiling in a helmet and harness on a zipline platform above a band forest`}
-              fill
-              sizes="(min-width: 1024px) 34rem, 100vw"
-              className="object-cover object-[50%_30%]"
-            />
+          <div className="relative mx-auto w-full max-w-md lg:mx-0 lg:justify-self-end">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-accent-soft">
+              <Image
+                src="/images/benjamin-klarer-suit.jpg"
+                alt={`${person.name} in a dark suit and red tie, arms crossed`}
+                fill
+                sizes="(min-width: 1024px) 28rem, 90vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>
