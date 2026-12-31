@@ -14,7 +14,7 @@ export const person = {
   firstName: "Ben",
   jobTitle: "Automation and AI Implementation Consultant",
   role: "Founder of Practical A.T.",
-  tagline: "Automation and AI implementation for local service businesses",
+  tagline: "Automation and AI implementation for small and medium businesses",
   location: {
     city: "Prescott",
     region: "Arizona",
@@ -23,14 +23,14 @@ export const person = {
   },
   /** One sentence. Used for meta descriptions and the Person schema. */
   summary:
-    "Benjamin Klarer is the founder of Practical A.T. in Prescott, Arizona. He builds automation, AI workflows and marketing systems that help local service businesses answer leads faster and book more jobs.",
+    "Benjamin Klarer is the founder of Practical A.T. in Prescott, Arizona. He builds automation, AI workflows and marketing systems that help small and medium businesses answer leads faster and book more jobs.",
   /**
    * Third-person bio for LinkedIn and other profiles. Not shown on this site.
    * Reuse the exact text elsewhere so search engines and AI assistants see one
    * consistent story.
    */
   bio: [
-    "Benjamin Klarer is the founder of Practical A.T., where he sets up automation, AI workflows and marketing systems for local service businesses. His work covers lead follow-up, appointment reminders, review management, paid ads and reporting.",
+    "Benjamin Klarer is the founder of Practical A.T., where he sets up automation, AI workflows and marketing systems for small and medium businesses. His work covers lead follow-up, appointment reminders, review management, paid ads and reporting.",
     "Before that he spent five years in sales at Verizon, advised more than 200 small-business clients as an Enrolled Agent, and trained as a software developer before AI coding tools existed. He spent two years building web applications and managing projects with Eightfold Technologies. He holds a degree in Business Management from the University of Arizona and lives in Prescott, Arizona.",
   ],
   image: "/images/benjamin-klarer.jpg",
@@ -51,7 +51,7 @@ export const company = {
   legalName: "Practical Accounting & Tax LLC",
   url: "https://practicalat.com",
   description:
-    "Practical A.T. sets up automation, AI workflows and marketing systems for local service businesses.",
+    "Practical A.T. sets up automation, AI workflows and marketing systems for small and medium businesses.",
   foundingDate: "2020",
   /** How the trade name relates to the legal entity. Shown in the footer. */
   relationship: "the automation division of",
@@ -159,7 +159,7 @@ export const capabilities = [
 ] as const;
 
 export const caseStudy = {
-  title: "A lead system for a local service business in Arizona",
+  title: "A lead system for a local small business",
   problem:
     "Leads came in but follow-up depended on someone being free to call back. Appointments were missed, and false negative reviews sat on the company's Google and Yelp listings.",
   built: [
@@ -211,7 +211,7 @@ export const roles: Role[] = [
     start: "March 2023",
     end: "Present",
     summary:
-      "I launched the automation side of my company in March 2023. Since March 2025 I have worked independently through it, setting up lead management, follow-up and marketing systems for local service businesses.",
+      "I launched the automation side of my company in March 2023. Since March 2025 I have worked independently through it, setting up lead management, follow-up and marketing systems for small and medium businesses.",
     points: [
       "Built a lead funnel from Meta ads that produced 300+ leads and $500,000+ in jobs in six months for one client",
       "Brought lead response time under five minutes and doubled the appointment show rate with GoHighLevel text automation",
@@ -232,7 +232,7 @@ export const roles: Role[] = [
     points: [
       "A dispatch app for scheduling police officers on private jobs, including a report builder and a messaging tool for email, SMS and push notifications",
       "An e-commerce shop for a health products company",
-      "An online store for commercial kitchen equipment",
+      "A Shopify store for commercial kitchen equipment",
       "A web app for a business brokerage",
       "Coordinated between multiple teams to keep tasks and dependencies updated, and kept the client informed",
       "Ran QA on each app and turned the findings into tracked tasks",
@@ -258,16 +258,21 @@ export const roles: Role[] = [
     ],
   },
   {
-    // TODO(ben): confirm the job title, the exact years and the name of the
-    // development program, then add two or three results from this role.
     id: "verizon",
-    title: "Sales",
+    title: "Solutions Specialist",
     organisation: "Verizon",
+    organisationNote: "Retail store",
     start: "2015",
     end: "2020",
     summary:
-      "Five years in sales, working directly with customers every day.",
-    points: ["Took part in a company development program"],
+      "I sold in a Verizon retail store and took on much of the work that kept it running day to day.",
+    points: [
+      "Took part in Verizon's leadership development program",
+      "Assigned keyholder: opened and closed the store and covered acting-manager duties",
+      "Managed store inventory",
+      "Handled technical support for customers, including de-escalating difficult situations",
+      "Provided internal tech support for the store team",
+    ],
   },
 ];
 
@@ -278,7 +283,7 @@ export const education = [
     credential: "Full-stack software engineering",
     start: "May 2022",
     end: "May 2023",
-    note: "Full-stack web development, learned and practiced before AI coding assistants.",
+    note: "JavaScript, React, Ruby and Rails, learned and practiced before AI coding assistants.",
   },
   {
     id: "arizona",
@@ -334,7 +339,7 @@ export const quickFacts = [
     term: "Focus",
     detail: "Automation, AI implementation, and project and task management",
   },
-  { term: "Works with", detail: "Local service businesses" },
+  { term: "Works with", detail: "Small and medium businesses" },
   { term: "Based in", detail: "Prescott, Arizona" },
   { term: "Education", detail: "Business Management, University of Arizona (2015)" },
   { term: "Training", detail: "Full-stack software engineering, Flatiron School (2023)" },

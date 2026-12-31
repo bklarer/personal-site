@@ -37,7 +37,7 @@ export default function Hero() {
             className="rise mt-6 max-w-2xl font-display text-2xl leading-snug md:text-[1.9rem]"
             style={step(2)}
           >
-            I set up automation and AI that help local service businesses{" "}
+            I set up automation and AI that help small and medium businesses{" "}
             <span className="text-accent">
               answer every lead and book more jobs.
             </span>

@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { caseStudy, education, roles, stats } from "@/lib/site";
 
 const description =
-  "Work history and results for Benjamin Klarer: automation and AI implementation at Practical A.T., web apps and project management with Eightfold Technologies, and earlier roles advising 200+ small businesses and in sales at Verizon.";
+  "Work history and results for Benjamin Klarer: automation and AI implementation at Practical A.T., web apps and project management with Eightfold Technologies, and earlier roles advising 200+ small businesses and five years at Verizon.";
 
 export const metadata = pageMetadata({ title: "Work", description, path: "/work" });
 

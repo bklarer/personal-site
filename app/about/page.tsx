@@ -9,7 +9,7 @@ import { profilePage } from "@/lib/schema";
 import { company, credentials, education, person, toolbox } from "@/lib/site";
 
 const description =
-  "The story of Benjamin Klarer: business degree, sales, small-business advising, software development, and now founder of Practical A.T., building automation and AI systems for local service businesses.";
+  "The story of Benjamin Klarer: business degree, sales, small-business advising, software development, and now founder of Practical A.T., building automation and AI systems for small and medium businesses.";
 
 export const metadata = pageMetadata({ title: "About", description, path: "/about" });
 
@@ -26,9 +26,10 @@ const chapters = [
   {
     id: "verizon",
     years: "2015 to 2020",
-    title: "Five years in sales",
+    title: "Five years at Verizon",
     body: [
-      "After graduating I went into sales at Verizon and stayed for five years. I also took part in one of the company's development programs. Talking with customers all day is where I learned to find out what someone needs before suggesting anything.",
+      "After graduating I joined a Verizon retail store as a Solutions Specialist and stayed for five years. Selling was only part of it. I managed inventory, was the person the team came to for tech support, and handled the customers whose technical problems had turned into frustration.",
+      "I was also made a keyholder, opening and closing the store and covering as acting manager, and I took part in Verizon's leadership development program.",
     ],
   },
   {
@@ -45,18 +46,18 @@ const chapters = [
     years: "2022 to 2025",
     title: "Learning to build software by hand",
     body: [
-      "I wanted to build the tools I kept wishing my clients had, so in 2022 I enrolled at Flatiron School and learned full-stack web development. This was before AI coding assistants, which means I learned to read, write and debug code the slow way. That still matters every time I check what an AI has produced.",
-      "In March 2023 I launched the software and automation side of my company under the name Practical A.T. and began contracting with Eightfold Technologies. Over two years I built web applications there, mostly on the frontend: a dispatch app for scheduling police officers, an e-commerce shop for health products, an online store for commercial kitchen equipment and an app for a business brokerage.",
+      "I wanted to build the tools I kept wishing my clients had, so in 2022 I enrolled at Flatiron School and learned JavaScript, React, Ruby and Rails. This was before AI coding assistants, which means I learned to read, write and debug code the slow way. That still matters every time I check what an AI has produced.",
+      "In March 2023 I launched the software and automation side of my company under the name Practical A.T. and began contracting with Eightfold Technologies. Over two years I built web applications there, mostly on the frontend: a dispatch app for scheduling police officers, an e-commerce shop for health products, a Shopify store for commercial kitchen equipment and an app for a business brokerage.",
       "Just as much of the job was keeping projects moving. I coordinated between multiple teams to keep tasks and dependencies updated and the client informed. I also scoped work, set priorities and ran QA.",
     ],
   },
   {
     id: "automation",
     years: "2025 to now",
-    title: "Automation and AI for local service businesses",
+    title: "Automation and AI for small and medium businesses",
     body: [
-      "Since March 2025 I have worked independently through Practical A.T. I set up the systems a local service business needs to turn inquiries into booked jobs: ads that bring leads in, automated texts and emails that follow up, reminders that get people to their appointments, and reporting that shows what is working.",
-      "For one Arizona client that produced more than 300 leads and over $500,000 in jobs in six months, with response times under five minutes and twice the appointment show rate.",
+      "Since March 2025 I have worked independently through Practical A.T. I set up the systems a small or medium business needs to turn inquiries into booked jobs: ads that bring leads in, automated texts and emails that follow up, reminders that get people to their appointments, and reporting that shows what is working.",
+      "For one local small business that produced more than 300 leads and over $500,000 in jobs in six months, with response times under five minutes and twice the appointment show rate.",
       "I use AI where it earns its place: drafting replies to reviews and client questions, automating reports on SEO competitors and ad performance, and improving the workflows themselves.",
     ],
   },

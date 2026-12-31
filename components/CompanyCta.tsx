@@ -22,7 +22,7 @@ export default function CompanyCta() {
               Work with me
             </p>
             <h2 id="cta-title" className="mt-3 text-4xl md:text-5xl">
-              Running a local service business?
+              Running a small or medium business?
             </h2>
             <p className="mt-5 text-lg text-band-muted">
               My client work runs through {company.name}, where you can see
