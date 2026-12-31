@@ -115,6 +115,7 @@ export const capabilities = [
     summary:
       "Keeping work moving: clear scope, clear priorities, and nothing stuck waiting on an answer.",
     done: [
+      "Coordinated between multiple teams to keep tasks and dependencies up to date",
       "Scoped and prioritized work across several projects at once",
       "Turned QA findings into tracked, assignable tasks",
       "Handled client communication and deadlines",
@@ -220,6 +221,7 @@ export const roles: Role[] = [
       "An e-commerce shop for a health products company",
       "A Shopify store for commercial kitchen equipment",
       "A web app for a business brokerage",
+      "Coordinated between multiple teams to keep tasks and dependencies up to date",
       "Ran QA on each app and turned the findings into tracked tasks",
       "Scoped work, set priorities and handled client communication",
       "Met regularly with the CEO and CTO to improve how projects were run",
