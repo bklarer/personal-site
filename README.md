@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# benjaminklarer.com
 
-## Getting Started
+Personal site for Benjamin Klarer. Three pages (Home, About, Work) built with Next.js 16, React 19 and Tailwind CSS 4, deployed on Vercel at https://www.benjaminklarer.com.
 
-First, run the development server:
+## Commands
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev        # local development at http://localhost:3000
+npm run build      # production build
+npm run start      # serve the production build
+npm run lint       # ESLint
+npm run typecheck  # TypeScript
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Every fact on the site lives in [`lib/site.ts`](lib/site.ts): name, bio, numbers, roles, dates, profile links. Pages, page metadata and structured data all read from that file, so a fact changed there changes everywhere. Do not hard-code facts in page files.
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Things still to fill in (search for `TODO(ben)`):
 
-## Learn More
+- **Profile URLs.** `personalProfiles` (LinkedIn, X, YouTube) and `companyProfiles` (LinkedIn page, Facebook, Instagram). A profile with an empty `url` is hidden and left out of structured data.
+- **Headshot.** Replace `public/images/benjamin-klarer.jpg` (portrait, at least 1200px wide). Keep the file name.
+- **Testimonials.** There is no testimonial section yet. Add one when there are real quotes.
 
-To learn more about Next.js, take a look at the following resources:
+There is deliberately no email address on the site.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## SEO
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- Per-page titles, descriptions, canonical URLs and Open Graph data via the Next.js Metadata API.
+- Structured data in [`lib/schema.ts`](lib/schema.ts): a `Person`, the `Organization` for Practical A.T. and a `WebSite`, plus a `ProfilePage` on `/about`.
+- `/sitemap.xml`, `/robots.txt` and a generated share image.
+- `/portfolio` and `/experience` (old URLs) redirect permanently to `/work`.
 
-## Deploy on Vercel
+### Checklist outside this repo
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Use the "Short bio" from the About page, the same headshot and the name "Benjamin Klarer" on every profile.
+2. Link each profile back to https://www.benjaminklarer.com.
+3. Verify the domain in Google Search Console and Bing Webmaster Tools and submit `/sitemap.xml`.
+4. Turn on Web Analytics and Speed Insights for the project in the Vercel dashboard. The components are already in the layout.
+5. On practicalat.com, set the Organization's `founder` to `{ "@id": "https://www.benjaminklarer.com/#person" }` and use `https://practicalat.com/#organization` as the Organization `@id`, so the two sites confirm each other.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+## Security
+
+Response headers are set in [`next.config.ts`](next.config.ts): Content-Security-Policy, HSTS, `X-Content-Type-Options`, `X-Frame-Options`, Referrer-Policy and Permissions-Policy. The site has no forms and no third-party scripts apart from Vercel Analytics. If a new external script or image host is added, it has to be allowed in the CSP there.

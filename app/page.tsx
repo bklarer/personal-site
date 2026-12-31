@@ -1,12 +1,21 @@
-import Hero from "@/components/Hero";
-import HomeAnimation from "@/components/HomeAnimation";
+import CompanyCta from "@/components/CompanyCta";
+import Capabilities from "@/components/home/Capabilities";
+import FactsAndLife from "@/components/home/FactsAndLife";
+import FeaturedResult from "@/components/home/FeaturedResult";
+import Hero from "@/components/home/Hero";
+import PathSoFar from "@/components/home/PathSoFar";
+import Principles from "@/components/home/Principles";
 
-export default function Home() {
-  // TODO: Clamp type text
-
+export default function HomePage() {
   return (
-    <Hero title={["BENJAMIN", "KLARER"]} split={true}>
-      <HomeAnimation />
-    </Hero>
+    <>
+      <Hero />
+      <Capabilities />
+      <FeaturedResult />
+      <Principles />
+      <PathSoFar />
+      <FactsAndLife />
+      <CompanyCta />
+    </>
   );
 }
