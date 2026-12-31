@@ -51,7 +51,7 @@ export const company = {
   legalName: "Practical Accounting & Tax LLC",
   url: "https://practicalat.com",
   description:
-    "Practical A.T. sets up automation, AI workflows and marketing systems for small and medium businesses.",
+    "Practical A.T. sets up automation, AI workflows and marketing systems for small and medium businesses, and is launching AI workshops to train their employees.",
   foundingDate: "2020",
   /** How the trade name relates to the legal entity. Shown in the footer. */
   relationship: "the automation division of",
@@ -176,7 +176,7 @@ export const caseStudy = {
 export const principles = [
   {
     title: "Find the bottleneck",
-    body: "Every business has one constraint holding everything else back. I look for that first, because fixing anything else will not change the result.",
+    body: "I start with the bottleneck because fixing it has the largest impact on the business. Everything else waits until the biggest constraint is dealt with.",
   },
   {
     title: "Fix the process, then automate",

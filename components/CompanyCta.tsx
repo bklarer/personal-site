@@ -27,7 +27,7 @@ export default function CompanyCta() {
             <p className="mt-5 text-lg text-band-muted">
               My client work runs through {company.name}, where you can see
               what I offer and start a conversation about your leads, follow-up
-              and marketing.
+              and marketing. AI workshops for your team are coming soon.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a

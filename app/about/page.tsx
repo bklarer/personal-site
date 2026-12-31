@@ -38,7 +38,7 @@ const chapters = [
     title: "My own company, and 200 small businesses",
     body: [
       "In January 2020 I founded Practical Accounting & Tax LLC. I became an Enrolled Agent, licensed by the IRS, and worked with E.R. Taxes on tax strategy, tax preparation, accounting and reporting for small businesses. I also tested the software the practice relied on.",
-      "Over four years I worked with more than 200 clients. Sitting across from that many owners taught me how small businesses really run. It is also where I started thinking in bottlenecks: most businesses have one constraint holding back everything else, and finding it comes before fixing anything.",
+      "Over four years I worked with more than 200 clients. Sitting across from that many owners taught me how small businesses really run. It is also where I started thinking in bottlenecks: most businesses have one constraint that matters more than the rest, and fixing it has the largest impact.",
     ],
   },
   {
@@ -146,6 +146,11 @@ export default function AboutPage() {
                 The work I enjoy most sits between people and systems: working
                 out what a team really needs, getting the right things built in
                 the right order, and making sure they keep working.
+              </p>
+              <p>
+                Next, {company.name} is starting AI workshops that train the
+                employees of small and medium businesses to use AI in their
+                own work.
               </p>
               <p>
                 That is what I do for clients through {company.name} today, and
