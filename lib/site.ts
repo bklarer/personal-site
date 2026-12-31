@@ -40,9 +40,10 @@ export const person = {
    * `focus` is the CSS object-position that keeps your face in the crop.
    */
   heroImage: {
-    src: "/images/benjamin-klarer-colorado.jpg",
-    alt: "Benjamin Klarer smiling and giving a thumbs up on a zipline platform above a pine forest",
-    focus: "50% 42%",
+    src: "/images/benjamin-klarer-cutout.webp",
+    alt: "Benjamin Klarer smiling, in a navy t-shirt",
+    width: 1400,
+    height: 1212,
   },
 } as const;
 

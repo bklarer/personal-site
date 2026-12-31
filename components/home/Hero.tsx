@@ -56,18 +56,26 @@ export default function Hero() {
             </Link>
           </div>
 
+          {/* Cut-out portrait standing on a soft panel; the results card overlaps its base. */}
           <div
-            className="rise relative mt-10 aspect-[4/3] w-full overflow-hidden rounded-t-[1.75rem] bg-accent-soft sm:aspect-[3/2] lg:aspect-[2/1]"
+            className="rise relative mt-14 aspect-[4/3] w-full sm:aspect-[2/1] md:mt-16"
             style={step(4)}
           >
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 overflow-hidden rounded-t-[1.75rem] bg-gradient-to-b from-accent-soft to-surface"
+            >
+              <div className="absolute left-1/2 top-[12%] aspect-square h-[130%] -translate-x-1/2 rounded-full bg-paper/60" />
+            </div>
+            {/* Taller than the panel, so the head rises above its top edge. */}
             <Image
               src={person.heroImage.src}
               alt={person.heroImage.alt}
-              fill
+              width={person.heroImage.width}
+              height={person.heroImage.height}
               priority
-              sizes="(min-width: 1152px) 67rem, 100vw"
-              className="object-cover"
-              style={{ objectPosition: person.heroImage.focus }}
+              sizes="(min-width: 1152px) 42rem, (min-width: 640px) 62vw, 100vw"
+              className="absolute bottom-0 left-1/2 h-[108%] w-auto max-w-none -translate-x-[60%]"
             />
           </div>
         </div>
