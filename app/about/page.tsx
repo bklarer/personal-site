@@ -39,7 +39,7 @@ const chapters = [
     body: [
       "I wanted to build the tools I kept wishing my clients had, so in 2022 I enrolled at Flatiron School and learned JavaScript, React, Ruby and Rails. This was before AI coding assistants, which means I learned to read, write and debug code the slow way. That still matters every time I check what an AI has produced.",
       "In March 2023 I launched the software and automation side of my company under the name Practical A.T. and began contracting with Eightfold Technologies. Over two years I built web applications there, mostly on the frontend: a dispatch app for scheduling police officers, an e-commerce shop for health products, a Shopify store for commercial kitchen equipment and an app for a business brokerage.",
-      "Just as much of the job was keeping projects moving. I coordinated between multiple teams to keep tasks and dependencies up to date, scoped work, set priorities, ran QA and spoke with clients directly.",
+      "Just as much of the job was keeping projects moving. I coordinated between multiple teams to keep tasks and dependencies updated and the client informed. I also scoped work, set priorities and ran QA.",
     ],
   },
   {
