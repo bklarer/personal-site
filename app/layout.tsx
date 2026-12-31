@@ -1,7 +1,7 @@
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Hanken_Grotesk } from "next/font/google";
+import { Hanken_Grotesk, Source_Serif_4 } from "next/font/google";
 import type { ReactNode } from "react";
 
 import Footer from "@/components/Footer";
@@ -13,7 +13,7 @@ import { SITE_URL, person } from "@/lib/site";
 
 import "./globals.css";
 
-const display = Fraunces({
+const display = Source_Serif_4({
   subsets: ["latin"],
   variable: "--font-display-face",
   display: "swap",

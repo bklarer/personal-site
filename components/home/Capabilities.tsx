@@ -21,7 +21,7 @@ export default function Capabilities() {
             <div className="flex items-baseline gap-4 md:col-span-4">
               <span
                 aria-hidden="true"
-                className="font-display text-lg italic text-accent"
+                className="font-display text-lg text-accent"
               >
                 {String(index + 1).padStart(2, "0")}
               </span>

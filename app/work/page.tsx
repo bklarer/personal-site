@@ -19,7 +19,7 @@ export default function WorkPage() {
             className="mt-4 max-w-4xl text-[clamp(2.75rem,7vw,5.25rem)] leading-[0.98]"
           >
             What I have done, and what{" "}
-            <span className="italic text-accent">came of it.</span>
+            <span className="text-accent">came of it.</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-muted">
             One detailed result from my current work, followed by the roles

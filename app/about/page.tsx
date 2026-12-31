@@ -68,7 +68,7 @@ export default function AboutPage() {
               className="mt-4 text-[clamp(2.75rem,7vw,5.25rem)] leading-[0.98]"
             >
               I&apos;m Ben. I make the busywork run{" "}
-              <span className="italic text-accent">itself.</span>
+              <span className="text-accent">itself.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted">
               I&apos;m {person.name}, founder of {company.name} in{" "}
