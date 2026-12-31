@@ -17,8 +17,8 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 80,
-          backgroundColor: "#f5eee2",
-          color: "#231c16",
+          backgroundColor: "#ffffff",
+          color: "#0c1424",
           fontFamily: "Georgia, serif",
         }}
       >
@@ -28,7 +28,7 @@ export default function OpenGraphImage() {
             fontSize: 26,
             letterSpacing: 4,
             textTransform: "uppercase",
-            color: "#a8401f",
+            color: "#1b3a9c",
           }}
         >
           {person.role}
@@ -44,7 +44,7 @@ export default function OpenGraphImage() {
               fontSize: 40,
               lineHeight: 1.25,
               maxWidth: 900,
-              color: "#655a4f",
+              color: "#4f5d73",
             }}
           >
             {person.tagline}
@@ -55,7 +55,7 @@ export default function OpenGraphImage() {
             style={{
               width: 64,
               height: 6,
-              backgroundColor: "#a8401f",
+              backgroundColor: "#1b3a9c",
               marginRight: 20,
             }}
           />

@@ -252,30 +252,6 @@ export const education = [
   },
 ] as const;
 
-/** Compact version of the story for the home page. */
-export const path = [
-  {
-    years: "2011 to 2015",
-    title: "Business degree",
-    body: "Business Management at the University of Arizona. Won the entrepreneurship capstone competition.",
-  },
-  {
-    years: "2020",
-    title: "Tax strategy",
-    body: "Founded Practical Accounting & Tax and served more than 200 clients.",
-  },
-  {
-    years: "2022 to 2025",
-    title: "Software",
-    body: "Learned to code at Flatiron School, then built web apps and managed projects with Eightfold Technologies.",
-  },
-  {
-    years: "2025 to now",
-    title: "Automation and AI",
-    body: "Working independently through Practical A.T. for local service businesses.",
-  },
-] as const;
-
 export const toolbox = [
   {
     group: "Automation and marketing",

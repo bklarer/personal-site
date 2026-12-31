@@ -1,11 +1,11 @@
 import CompanyCta from "@/components/CompanyCta";
 import Capabilities from "@/components/home/Capabilities";
-import FactsAndLife from "@/components/home/FactsAndLife";
 import FeaturedResult from "@/components/home/FeaturedResult";
 import Hero from "@/components/home/Hero";
-import PathSoFar from "@/components/home/PathSoFar";
+import NextPages from "@/components/home/NextPages";
 import Principles from "@/components/home/Principles";
 
+/** Home is the pitch: what I do and the proof. The personal story lives on /about. */
 export default function HomePage() {
   return (
     <>
@@ -13,8 +13,7 @@ export default function HomePage() {
       <Capabilities />
       <FeaturedResult />
       <Principles />
-      <PathSoFar />
-      <FactsAndLife />
+      <NextPages />
       <CompanyCta />
     </>
   );

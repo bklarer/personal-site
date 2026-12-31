@@ -45,10 +45,9 @@ export default function Hero() {
               className="rise mt-5 hidden max-w-xl text-muted sm:block"
               style={{ "--i": 3 } as React.CSSProperties}
             >
-              I&apos;m Ben. I started in tax strategy, learned to build software
-              by hand, and now put both to work on the unglamorous parts of a
-              business: follow-up, scheduling, reviews, reporting and keeping
-              projects on track.
+              I take the unglamorous parts of a business off people&apos;s
+              plates: lead follow-up, scheduling, reviews, reporting and
+              keeping projects on track.
             </p>
             <div
               className="rise mt-8 flex flex-wrap gap-3"
@@ -88,7 +87,7 @@ export default function Hero() {
 
       <section aria-labelledby="proof-title" className="relative -mt-14">
         <div className="shell">
-          <div className="rounded-[1.75rem] border border-line bg-surface px-6 py-7 shadow-[0_24px_60px_-40px_rgba(35,28,22,0.45)] md:px-10 md:py-9">
+          <div className="rounded-[1.75rem] border border-line bg-surface px-6 py-7 shadow-[0_24px_60px_-36px_rgba(13,27,62,0.35)] md:px-10 md:py-9">
             <h2
               id="proof-title"
               className="font-sans text-[0.8125rem] font-semibold uppercase tracking-[0.14em] text-muted"

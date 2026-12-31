@@ -8,23 +8,23 @@ export default function CompanyCta() {
   return (
     <section aria-labelledby="cta-title" className="pb-16 md:pb-24">
       <div className="shell">
-        <div className="relative overflow-hidden rounded-[2rem] bg-pine px-6 py-12 text-pine-ink md:px-14 md:py-16">
+        <div className="relative overflow-hidden rounded-[2rem] bg-band px-6 py-12 text-band-ink md:px-14 md:py-16">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full border border-pine-muted/25"
+            className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full border border-band-muted/25"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-8 -top-8 h-72 w-72 rounded-full border border-pine-muted/15"
+            className="pointer-events-none absolute -right-8 -top-8 h-72 w-72 rounded-full border border-band-muted/15"
           />
           <div className="relative max-w-2xl">
-            <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.14em] text-pine-muted">
+            <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.14em] text-band-muted">
               Work with me
             </p>
             <h2 id="cta-title" className="mt-3 text-4xl md:text-5xl">
               Running a local service business?
             </h2>
-            <p className="mt-5 text-lg text-pine-muted">
+            <p className="mt-5 text-lg text-band-muted">
               My client work runs through {company.name}, where you can see
               what I offer and start a conversation about your leads, follow-up
               and marketing.
@@ -33,7 +33,7 @@ export default function CompanyCta() {
               <a
                 href={company.url}
                 rel="noopener"
-                className="btn bg-pine-ink text-pine hover:bg-white"
+                className="btn bg-band-ink text-band hover:bg-white"
               >
                 Visit {company.name}
                 <ArrowUpRight aria-hidden="true" className="h-4 w-4" />

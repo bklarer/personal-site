@@ -3,32 +3,32 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --paper: #f5eee2;
-  --surface: #fbf7ef;
-  --ink: #231c16;
-  --muted: #655a4f;
-  --line: #dfd3c0;
-  --accent: #a8401f;
-  --accent-ink: #fff8f0;
-  --accent-soft: #efd8c6;
-  --pine: #26392f;
-  --pine-ink: #f3ecdf;
-  --pine-muted: #b9c4b6;
+  --paper: #ffffff;
+  --surface: #f3f6fb;
+  --ink: #0c1424;
+  --muted: #4f5d73;
+  --line: #dbe2ee;
+  --accent: #1b3a9c;
+  --accent-ink: #ffffff;
+  --accent-soft: #e4ebfb;
+  --band: #0b1a3f;
+  --band-ink: #f3f6fd;
+  --band-muted: #aebbd9;
   color-scheme: light;
 }
 
 .dark {
-  --paper: #191512;
-  --surface: #221d19;
-  --ink: #f1e9dc;
-  --muted: #ada092;
-  --line: #3b322a;
-  --accent: #e58a66;
-  --accent-ink: #1f140e;
-  --accent-soft: #46291d;
-  --pine: #223329;
-  --pine-ink: #f1e9dc;
-  --pine-muted: #a9b6a7;
+  --paper: #0a0f1a;
+  --surface: #111a2b;
+  --ink: #e8eef9;
+  --muted: #9ba9c0;
+  --line: #24304a;
+  --accent: #8eb0ff;
+  --accent-ink: #081022;
+  --accent-soft: #17254a;
+  --band: #111d3d;
+  --band-ink: #f3f6fd;
+  --band-muted: #aebbd9;
   color-scheme: dark;
 }
 
@@ -41,9 +41,9 @@
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
   --color-accent-soft: var(--accent-soft);
-  --color-pine: var(--pine);
-  --color-pine-ink: var(--pine-ink);
-  --color-pine-muted: var(--pine-muted);
+  --color-band: var(--band);
+  --color-band-ink: var(--band-ink);
+  --color-band-muted: var(--band-muted);
   --font-display: var(--font-display-face), "Iowan Old Style", Georgia, serif;
   --font-sans: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
 }
@@ -63,17 +63,6 @@
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-  }
-
-  /* Faint paper grain so large flat areas feel printed, not painted. */
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    opacity: 0.05;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
   h1,

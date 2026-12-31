@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import FactsAndLife from "@/components/about/FactsAndLife";
 import CompanyCta from "@/components/CompanyCta";
 import { pageMetadata } from "@/lib/metadata";
 import JsonLd from "@/components/JsonLd";
@@ -120,6 +121,10 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <div className="border-t border-line">
+        <FactsAndLife />
+      </div>
+
       <section aria-labelledby="next-title" className="bg-surface py-16 md:py-24">
         <div className="shell grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
@@ -147,7 +152,7 @@ export default function AboutPage() {
           <div className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem] bg-accent-soft">
             <Image
               src="/images/benjamin-klarer-colorado.jpg"
-              alt={`${person.name} smiling in a helmet and harness on a zipline platform above a pine forest`}
+              alt={`${person.name} smiling in a helmet and harness on a zipline platform above a band forest`}
               fill
               sizes="(min-width: 1024px) 34rem, 100vw"
               className="object-cover object-[50%_30%]"
