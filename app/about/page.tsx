@@ -57,7 +57,7 @@ const chapters = [
     title: "Automation and AI for small and medium businesses",
     body: [
       "Since March 2025 I have worked independently through Practical A.T. I set up the systems a small or medium business needs to turn inquiries into booked jobs: ads that bring leads in, automated texts and emails that follow up, reminders that get people to their appointments, and reporting that shows what is working.",
-      "For one local small business that produced more than 300 leads and over $500,000 in jobs in six months, with response times under five minutes and twice the appointment show rate.",
+      "For one local small business that produced more than 300 additional leads and over $500,000 in additional jobs in six months, with response times under five minutes and twice the appointment show rate.",
       "I use AI where it earns its place: drafting replies to reviews and client questions, automating reports on SEO competitors and ad performance, and improving the workflows themselves.",
     ],
   },

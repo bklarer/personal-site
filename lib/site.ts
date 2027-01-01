@@ -92,8 +92,8 @@ export const live = (profiles: Profile[]) =>
 export const stats = {
   context: "Most recent project for a local small business. In six months:",
   items: [
-    { value: "300+", label: "leads generated" },
-    { value: "$500K+", label: "in jobs from those leads" },
+    { value: "300+", label: "additional leads generated" },
+    { value: "$500K+", label: "in additional jobs from those leads" },
     { value: "< 5 min", label: "lead response time" },
     { value: "2×", label: "appointment show rate" },
   ],
@@ -170,7 +170,7 @@ export const caseStudy = {
     "Website management",
   ],
   outcome:
-    "Over six months the system generated more than 300 leads and over $500,000 in jobs. Lead response time dropped to under five minutes and the appointment show rate doubled.",
+    "Over six months the system generated more than 300 additional leads and over $500,000 in additional jobs. Lead response time dropped to under five minutes and the appointment show rate doubled.",
 } as const;
 
 export const principles = [
@@ -213,7 +213,7 @@ export const roles: Role[] = [
     summary:
       "I launched the automation side of my company in March 2023. Since March 2025 I have worked independently through it, setting up lead management, follow-up and marketing systems for small and medium businesses.",
     points: [
-      "Built a lead funnel from Meta ads that produced 300+ leads and $500,000+ in jobs in six months for one client",
+      "Built a lead funnel from Meta ads that produced 300+ additional leads and $500,000+ in additional jobs in six months for one client",
       "Brought lead response time under five minutes and doubled the appointment show rate with GoHighLevel text automation",
       "Set up text and email nurture sequences for new and returning leads",
       "Removed false negative reviews from Google and Yelp",
