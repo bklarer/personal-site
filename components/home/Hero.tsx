@@ -39,7 +39,7 @@ export default function Hero() {
           >
             I set up automation and AI that help small and medium businesses{" "}
             <span className="text-accent">
-              answer every lead and book more jobs.
+              save valuable time, answer every lead and book more jobs.
             </span>
           </p>
 
