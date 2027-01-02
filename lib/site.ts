@@ -270,6 +270,7 @@ export const roles: Role[] = [
       "Took part in Verizon's leadership development program",
       "Assigned keyholder: opened and closed the store and covered acting-manager duties",
       "Managed store inventory",
+      "Ran workshops that taught people about their phones and how to use them",
       "Handled technical support for customers, including de-escalating difficult situations",
       "Provided internal tech support for the store team",
     ],

@@ -28,7 +28,7 @@ const chapters = [
     years: "2015 to 2020",
     title: "Five years at Verizon",
     body: [
-      "After graduating I joined a Verizon retail store as a Solutions Specialist and stayed for five years. Selling was only part of it. I managed inventory, was the person the team came to for tech support, and handled the customers whose technical problems had turned into frustration.",
+      "After graduating I joined a Verizon retail store as a Solutions Specialist and stayed for five years. Selling was only part of it. I managed inventory, was the person the team came to for tech support, handled the customers whose technical problems had turned into frustration, and ran workshops that taught people about their phones and how to use them.",
       "I was also made a keyholder, opening and closing the store and covering as acting manager, and I took part in Verizon's leadership development program.",
     ],
   },
